@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="betutor.css">
+</head>
+<body>
+    <nav>
+        <h2>SKILLSWAP</h2>
+        <ul>
+            <li><a href="frontpage.html">Home</a></li>
+            <li><a href="betutor.html"> Be Tutor</a></li>
+            <li><a href="findtutor.html">Find Tutor</a></li>
+            
+        </ul>
+    </nav>
+    <section class="tutor-hero">
+        <h1>Become a tutor</h1>
+        <p>Share your knowledge ,help students and offer your skills on Skillswap</p>
+        </section>
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" placeholder="enter your name" id="name"><br>
+        <label for="skill">Skill/Subject to teach:</label>
+        <input id="skill" type="text" placeholder="e.g. Pyhton,Math,HTML"><br>
+        br>
+       <div class="time-row">
+    <div class="time-field">
+        <label for="start">Start Time:</label>
+        <input type="time" id="start">
+    </div>
+
+    <div class="time-field">
+        <label for="end">End Time:</label>
+        <input type="time" id="end">
+    </div>
+</div>
+        <div class="days">
+             <label>Available Days:</label>
+
+            <input type="checkbox" name="day" value="Monday"> Monday
+            <input type="checkbox" name="day" value="Tuesday"> Tuesday
+            <input type="checkbox" name="day" value="Wednesday"> Wednesday
+            <input type="checkbox" name="day" value="Thursday"> Thursday
+            <input type="checkbox" name="day" value="Friday"> Friday
+            <input type="checkbox" name="day" value="Saturday"> Saturday
+            <input type="checkbox" name="day" value="Sunday"> Sunday
+            </div>
+            <br>
+         <label for="place">Place to Meet:</label>
+
+<select id="place" name="place">
+    <option value="">Select Place</option>
+    <option>Library</option>
+    <option>Classroom</option>
+    <option>Online</option>
+    <option>Hostel</option>
+    <option>Other</option>
+</select><br>
+<label for="fee">Amount to charge:</label>
+<input id="fee" type="text" placeholder="what amount will you charge..">
+<label for="description">About Your Teaching:</label>
+<textarea id="description" name="description" rows="4" placeholder="Describe your skills and teaching style..."></textarea><br>
+
+<button onclick="submitOffer()" type="button">Register as tutor</button>
+    </form>
+    <footer>
+    <p>&copy; 2026 SkillSwap. Learn, Share & Grow Together.</p>
+</footer>
+<script src="betutor.js"></script>
+    </body>
+    </html>

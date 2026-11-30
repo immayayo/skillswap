@@ -1,0 +1,272 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+}
+nav {
+    background-color: #1e3a8a;
+    padding: 15px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #93c5fd;
+}
+nav h2 {
+    color: white;
+    margin: 0;
+}
+nav {
+    background-color: #1e3a8a;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+section h1 {
+    font-size: 40px;
+    color: #1e3a8a;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 50px;
+    background-color: #eaf1ff;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+/* Popular Skills Section */
+
+.popular-skills {
+    padding: 60px 50px;
+    background-color: #f4f7fb;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    font-size: 16px;
+    color: #64748b;
+}
+
+/* Skills Cards */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background-color: white;
+    width: 220px;
+    padding: 25px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.15);
+}
+/* Meet Our Peer Tutors Section */
+
+.peer-tutors {
+    padding: 65px 50px;
+    background-color: #eaf1ff;
+}
+
+.peer-tutors .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.peer-tutors .section-heading h2 {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.peer-tutors .section-heading p {
+    font-size: 16px;
+    color: #64748b;
+}
+
+/* Tutor Cards */
+
+.tutors-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tutor-card {
+    background-color: white;
+    width: 260px;
+    padding: 30px 22px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.tutor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(30, 58, 138, 0.15);
+}
+
+.tutor-avatar {
+    width: 85px;
+    height: 85px;
+    background-color: #dbeafe;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+}
+
+.tutor-card h3 {
+    color: #1e3a8a;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.tutor-skill {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.tutor-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.tutor-card a {
+    display: inline-block;
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tutor-card a:hover {
+    background-color: #2563eb;
+}
+.footer {
+    background-color: #172554;
+    color: white;
+    padding: 35px 20px 15px;
+    text-align: center;
+}
+
+.footer-content h2 {
+    color: #93c5fd;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #93c5fd;
+}
+
+.footer-bottom {
+    border-top: 1px solid #334155;
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+.footer-bottom p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 0;
+}

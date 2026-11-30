@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="findtutor.css">
+</head>
+<body>
+    <nav>
+        <h2>SKILLSWAP</h2>
+        <ul>
+            <li><a href="frontpage.html">Home</a></li>
+            <li><a href="betutor.html"> Be Tutor</a></li>
+            <li><a href="findtutor.html">Find Tutor</a></li>
+            
+        </ul>
+        </nav>
+       <section class="find-hero">
+    <h1>Find Your Perfect Tutor</h1>
+    <p>Learn from fellow students and teachers who are ready to share their knowledge.</p>
+
+    <div class="search-box">
+        <input  id="searchInput" type="text" placeholder="Search by skill or subject...">
+        <button  onclick="searchTutor()">Search</button>
+        <button onclick="clearSearch()">Clear</button>
+    </div>
+</section>
+<section class="tutor-list">
+    <h2>Available Tutors</h2>
+
+    <div class="tutor-container">
+
+        <div class="tutor-card" id="mansiCard">
+            <h3>Mansi singh</h3>
+            <p><strong>Skill:</strong> Python Programming</p>
+            <p><strong>Available:</strong> Mon - Fri, 4 PM - 6 PM</p>
+            <p><strong>Place:</strong> Library</p>
+            <p><strong>Fee:</strong> 50 points/hour</p>
+            <button onclick="bookSession('Mansi Singh')">Book Session</button>
+        </div>
+
+        <div class="tutor-card" id="aryanCard">
+            <h3>Aryan</h3>
+            <p><strong>Skill:</strong> HTML & CSS</p>
+            <p><strong>Available:</strong> Tue - Sat, 3 PM - 5 PM</p>
+            <p><strong>Place:</strong> Online</p>
+            <p><strong>Fee:</strong> 40 points/hour</p>
+            <button onclick="bookSession('Aryan')">Book Session</button>
+        </div>
+
+        <div class="tutor-card" id="jaishreeCard">
+            <h3>Jaishree</h3>
+            <p><strong>Skill:</strong> Mathematics</p>
+            <p><strong>Available:</strong> Mon - Wed, 5 PM - 7 PM</p>
+            <p><strong>Place:</strong> Classroom</p>
+            <p><strong>Fee:</strong> 30 points/hour</p>
+            <button onclick="bookSession('Jaishree')">Book Session</button>
+        </div>
+
+    </div>
+</section>
+<footer>
+    <p>&copy; 2026 SkillSwap. Learn, Share & Grow Together.</p>
+</footer>
+<script src="findtutor.js"></script>
+       
+    
+    </body>
+    </html>

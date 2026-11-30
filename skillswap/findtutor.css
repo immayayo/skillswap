@@ -1,0 +1,163 @@
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+nav h2 {
+    color: #243b67;
+    font-size: 26px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #5278c5;
+}
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7ff;
+    color: #333;
+}
+/* Find Tutor Hero */
+.find-hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.find-hero h1 {
+    font-size: 40px;
+    color: #243b67;
+    margin-bottom: 15px;
+}
+
+.find-hero p {
+    font-size: 17px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
+    margin: auto;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #d5dce8;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #5278c5;
+}
+
+.search-box button {
+    padding: 14px 25px;
+    background: #243b67;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #5278c5;
+}
+/* Tutor List */
+.tutor-list {
+    padding: 20px 8% 60px;
+}
+
+.tutor-list h2 {
+    text-align: center;
+    color: #243b67;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.tutor-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.tutor-card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.tutor-card:hover {
+    transform: translateY(-5px);
+}
+
+.tutor-card h3 {
+    color: #243b67;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.tutor-card p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.tutor-card button {
+    width: 100%;
+    padding: 12px;
+    background: #243b67;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tutor-card button:hover {
+    background: #5278c5;
+}
+/* Footer */
+footer {
+    background: #243b67;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
